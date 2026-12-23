@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lengua y Cultura Brasileña</title>
+
+<style>
+*{box-sizing:border-box; scroll-behavior:smooth;}
+
+body{
+ margin:0;
+ font-family:"Times New Roman",serif;
+ font-size:18px;
+ line-height:1.55;
+ color:#173b2b;
+ background:linear-gradient(135deg,#fff8dc,#d9f5df);
+}
+
+header{
+ text-align:center;
+ padding:45px 20px;
+ background:linear-gradient(135deg,#006b3c,#f4d900,#009c3b);
+}
+
+h1{
+ margin:0;
+ font-size:45px;
+ color:#39ff14;
+ text-shadow:0 0 6px #39ff14,0 0 15px #00eaff,0 0 25px #39ff14;
+}
+
+header p{color:white;font-size:22px; text-shadow: 0 1px 4px rgba(0,0,0,0.6);}
+
+nav{
+ position:sticky;
+ top:0;
+ z-index:10;
+ text-align:center;
+ padding:14px;
+ background:#173b2b;
+ border-bottom:3px solid #f4d900;
+}
+
+nav a{
+ color:#39ff14;
+ margin:6px 10px;
+ text-decoration:none;
+ font-weight:bold;
+ display:inline-block;
+}
+
+nav a:hover{
+ color:#f4d900;
+ text-decoration:underline;
+}
+
+main{max-width:1100px;margin:auto;padding:20px}
+
+section{
+ background:#fffffff2;
+ margin:22px 0;
+ padding:25px;
+ border-radius:18px;
+ box-shadow:0 3px 12px #777;
+}
+
+h2{
+ color:#b32828;
+ border-bottom:3px solid #f4d900;
+ padding-bottom:6px;
+}
+
+h3{
+ color:#006b3c;
+}
+
+button{
+ background:#16834a;
+ color:white;
+ border:0;
+ border-radius:9px;
+ padding:10px 16px;
+ margin:5px;
+ font:inherit;
+ cursor:pointer;
+ transition: background 0.2s, transform 0.1s;
+}
+
+button:hover{background:#b32828;}
+button:active{transform:scale(0.98);}
+
+.btn-voz{
+ background:#006b3c;
+ border:2px solid #f4d900;
+ font-size:16px;
+ padding:7px 14px;
+}
+
+.btn-voz:hover{
+ background:#173b2b;
+ color:#39ff14;
+}
+
+.mapa{
+ max-width:850px;
+ margin:20px auto;
+ border:4px solid #16834a;
+ border-radius:15px;
+ overflow:hidden;
+}
+
+.mapa iframe{
+ width:100%;
+ height:350px;
+ border:0;
+ display:block;
+}
+
+.imagen{
+ width:100%;
+ max-height:260px;
+ object-fit:cover;
+ border-radius:14px;
+}
+
+.imagen-grande {
+  width: 90%;
+  max-width: 440px;       
+  height: 560px;          
+  display: block;
+  object-fit: cover;      
+  margin: 18px auto;
+  border-radius: 15px;
+  border: 4px solid #16834a;
+  box-shadow: 0 4px 12px #777;
+
+}
+
+.pie-imagen {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+  font-size: 16px;
+  margin-top: -8px;
+}
+
+.cards{display:flex;flex-wrap:wrap;gap:18px}
+.card{flex:1 1 230px;background:#fff3bd;padding:16px;border-radius:14px;border-left:5px solid #16834a;}
+.card h3{color:#006b3c; margin-top:0;}
+
+.tabla-contenedor{overflow-x:auto; margin:16px 0;}
+table{
+ width:100%;
+ border-collapse:collapse;
+ background:white;
+}
+th{
+ background:#173b2b;
+ color:#f4d900;
+ padding:10px;
+ text-align:left;
+}
+td{
+ padding:10px;
+ border-bottom:1px solid #ccc;
+ vertical-align:top;
+}
+tr:nth-child(even) td{
+ background:#f3faf5;
+}
+
+.caja-fonetica{
+ background:#eef9f1;
+ border:2px solid #16834a;
+ border-radius:14px;
+ padding:18px;
+ margin:15px 0;
+}
+
+.cita-literaria{
+ background:#fff8dc;
+ border-left:5px solid #b32828;
+ padding:14px 18px;
+ border-radius:0 12px 12px 0;
+ font-size:20px;
+ margin:14px 0;
+}
+
+footer{
+ text-align:center;
+ background:#173b2b;
+ color:white;
+ padding:24px;
+ border-top:4px solid #f4d900;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌎 Lengua y Cultura Brasileña 🌎</h1>
+<p>Historia, diversidad, tradiciones y formas de vida</p>
+
+<button onclick="document.getElementById('audio').play()">
+🎵 Reproducir música brasileña
+</button>
+
+<button onclick="document.getElementById('audio').pause()">
+⏸ Pausar música
+</button>
+
+<audio id="audio" src="musica.mp3" loop></audio>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#ubicacion">Ubicación</a>
+<a href="#historia">Historia</a>
+<a href="#lenguas">Lenguas</a>
+<a href="#muestra">Muestra Oral</a>
+<a href="#tradiciones">Tradiciones</a>
+<a href="#artes">Música y Artes</a>
+<a href="#comida">Gastronomía</a>
+<a href="#estilo">Estilo de Vida</a>
+<a href="#mexico">En México</a>
+<a href="#juego">Juego</a>
+</nav>
+
+<main>
+
+<section id="inicio">
+<h2>Presentación</h2>
+<img class="imagen"
+src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1200&q=80"
+alt="Paisaje urbano de Brasil">
+
+<p>
+La lengua y cultura brasileña constituyen el mayor núcleo lusófono del mundo
+y una de las síntesis culturales más diversas de América. Su identidad es
+resultado del encuentro entre pueblos indígenas originarios, colonizadores portugueses,
+población africana y corrientes migratorias europeas y asiáticas.
+</p>
+</section>
+
+<section id="ubicacion">
+<h2>1. Ubicación geográfica y macrorregiones</h2>
+
+<p>
+Brasil ocupa casi la mitad oriental y central de América del Sur y tiene una superficie aproximada
+de <b>8.51 millones de kilómetros cuadrados</b>. Limita con todos los países
+sudamericanos, excepto Chile y Ecuador, y posee más de <b>7,400 km de costa</b> sobre el
+océano Atlántico. Fuera de sus fronteras, el portugués brasileño se habla en amplias comunidades de la diáspora en Estados Unidos, Portugal, Japón, Paraguay y México.
+</p>
+
+<div class="mapa">
+<iframe
+src="https://www.openstreetmap.org/export/embed.html?bbox=-74.5%2C-34.5%2C-34%2C6.5&layer=mapnik"
+title="Mapa de Brasil"
+loading="lazy"></iframe>
+</div>
+
+<img class="imagen-grande"
+src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQGuAQ8tkExh5jSH2orlH5wdFx1iq-g4YS9U6OGmaBArOGhwyvh5dppKMhdClVzJ0eRyMsWWEMH4NkDE3c"
+alt="Paisaje de Río de Janeiro, Brasil">
+<p class="pie-imagen">
+  Ubicación y paisaje emblemático de Brasil en Sudamérica. Fuente: werbeantrieb
+</p>
+
+<h3>Las cinco macrorregiones de Brasil</h3>
+
+<div class="cards">
+<article class="card">
+<h3>Norte</h3>
+<p>Dominada por la cuenca amazónica. Destacan la biodiversidad, la cultura fluvial y la fuerte presencia de pueblos indígenas.</p>
+</article>
+
+<article class="card">
+<h3>Nordeste</h3>
+<p>Cuenta con costas tropicales y el <i>sertão</i> semiárido. Es cuna histórica de la colonización, las tradiciones afrobrasileñas y las fiestas populares más emblemáticas.</p>
+</article>
+
+<article class="card">
+<h3>Centro-Oeste</h3>
+<p>Comprende la sabana del <i>Cerrado</i>, el humedal del Pantanal y Brasilia, capital federal del país.</p>
+</article>
+
+<article class="card">
+<h3>Sudeste</h3>
+<p>Es el corazón económico, financiero e industrial. Incluye São Paulo, Río de Janeiro, Minas Gerais y Espírito Santo.</p>
+</article>
+
+<article class="card">
+<h3>Sur</h3>
+<p>Tiene clima templado y subtropical con una fuerte influencia de la inmigración alemana, italiana, polaca y ucraniana.</p>
+</article>
+</div>
+</section>
+
+<section id="historia">
+<h2>2. Evolución histórica de la lengua e identidad</h2>
+
+<ul>
+<li><b>1595:</b> El misionero jesuita José de Anchieta publicó la primera gramática del tupinambá (<i>Arte de gramática da língua mais usada na costa do Brasil</i>). Durante los primeros siglos coloniales, una lengua franca de base tupí llamada <i>língua geral</i> fue el idioma más hablado en calles, mercados y expediciones.</li>
+<li><b>1758:</b> El Marqués de Pombal instituyó el portugués como única lengua oficial de Brasil y prohibió la <i>língua geral</i>, impulsando la expansión territorial del portugués con fuerte sustrato léxico tupí y africano.</li>
+<li><b>1922:</b> La Semana de Arte Moderna en São Paulo rompió con los modelos académicos europeos y reivindicó el habla cotidiana brasileña junto con las raíces indígenas y afrobrasileñas.</li>
+<li><b>1958:</b> Con la grabación de <i>Chega de Saudade</i> (João Gilberto, Tom Jobim y Vinícius de Moraes), nació en Río de Janeiro la Bossa Nova, movimiento que fusionó samba y jazz y proyectó el portugués brasileño por el mundo.</li>
+<li><b>2014:</b> La rueda de capoeira fue reconocida por la UNESCO como Patrimonio Cultural Inmaterial de la Humanidad, sumándose al <i>Samba de Roda</i> de Bahía, el <i>Frevo</i> de Pernambuco y el <i>Círio de Nazaré</i> de Pará.</li>
+</ul>
+</section>
+
+<section id="lenguas">
+<h2>3. Lenguas habladas, número de hablantes y variedades lingüísticas</h2>
+
+<p>
+Aunque el portugués es el idioma oficial a nivel federal, Brasil es un país profundamente multilingüe. Además, <b>96 municipios brasileños</b> han otorgado estatus de <b>lengua cooficial</b> junto al portugués a 61 idiomas locales (como <i>nheengatu</i>, <i>tukano</i>, <i>baniwa</i> y <i>yanomami</i> en São Gabriel da Cachoeira, o el <i>pomerano</i> en Pomerode).
+</p>
+
+<div class="tabla-contenedor">
+<table>
+<thead>
+<tr>
+<th>Categoría lingüística</th>
+<th>Lenguas principales</th>
+<th>Número de hablantes y estatus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Idioma oficial</b></td>
+<td>Portugués brasileño (<code>pt-BR</code>)</td>
+<td>Más de <b>212 millones</b> de hablantes (alrededor del 98 % de la población nacional).</td>
+</tr>
+<tr>
+<td><b>Lenguas indígenas</b></td>
+<td>Tikuna (51,978), Guaraní Kaiowá (38,658), Guajajara (29,212), Kaingang (27,482) y Nheengatu.</td>
+<td>El Censo 2022 del IBGE registró <b>295 lenguas indígenas</b> habladas en hogares por <b>474,856 personas</b> (de 2 años o más).</td>
+</tr>
+<tr>
+<td><b>Lenguas de inmigración y frontera</b></td>
+<td>Hunsrückisch (alemán riograndense), pomerano, talian (véneto), japonés y español.</td>
+<td>El alemán y el talian tienen cientos de miles de hablantes en el sur; el español supera 1.8 millones de hablantes nativos.</td>
+</tr>
+<tr>
+<td><b>Lengua de señas</b></td>
+<td>Libras (<i>Língua Brasileira de Sinais</i>)</td>
+<td>Reconocida oficialmente por ley federal desde 2002 (Ley 10.436), junto con más de 20 lenguas de señas indígenas o comunitarias.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Variedades dialectales del portugués brasileño</h3>
+
+<p>
+Frente al portugués de Portugal, la variante brasileña se distingue por vocales más abiertas y sonoras, el uso cotidiano de <i>você</i> en lugar de <i>tu</i> en la mayor parte del país, el gerundio (<i>estou falando</i>) y miles de préstamos de origen tupí (<i>abacaxi</i>, <i>pipoca</i>, <i>tucano</i>) y africano (<i>dendê</i>, <i>moleque</i>, <i>samba</i>).
+</p>
+
+<ul>
+<li><b>Carioca / Fluminense (Río de Janeiro):</b> Pronunciación palatalizada de la “-s” final como <i>sh</i> (por ejemplo, <i>dois</i> suena <i>doish</i>) y “r” gutural.</li>
+<li><b>Paulistano (ciudad de São Paulo):</b> Ritmo acelerado con fuerte influencia léxica y prosódica italiana.</li>
+<li><b>Caipira (interior de São Paulo, Paraná y Goiás):</b> Caracterizado por la “r” retrofleja (similar a la “r” del inglés estadounidense en <i>porta</i>).</li>
+<li><b>Mineiro (Minas Gerais):</b> Entonación cantada, reducción de sílabas finales y expresiones propias como “uai” o “trem” (para referirse a cualquier objeto).</li>
+<li><b>Nordestino y Baiano (Noreste):</b> Vocales pretónicas muy abiertas, pronunciación dental de “di/ti” y gran riqueza rítmica.</li>
+<li><b>Gaúcho (Rio Grande do Sul):</b> Uso habitual del pronombre “tu”, vocabulario compartido con el español rioplatense y expresiones como “tchê” o “bah”.</li>
+</ul>
+</section>
+
+<section id="muestra">
+<h2>4. Muestra escrita y sonido fonológico (oral)</h2>
+
+<div class="cita-literaria">
+<b>Poema de Carlos Drummond de Andrade:</b><br>
+<i>“A alegria não está nas coisas, está em nós.”</i><br>
+<small>Traducción: “La alegría no está en las cosas, está en nosotros.”</small><br>
+<button class="btn-voz" onclick="hablarPortugues('A alegria não está nas coisas, está em nós.')">🔊 Escuchar frase</button>
+</div>
+
+<div class="caja-fonetica">
+<p>
+<b>Conversación cotidiana:</b><br>
+— <i>Oi, tudo bem? Bora tomar um cafezinho e comer um pão de queijo?</i><br>
+— Hola, ¿todo bien? ¿Vamos a tomar un cafecito y comer un pan de queso?<br>
+<button class="btn-voz" onclick="hablarPortugues('Oi, tudo bem? Bora tomar um cafezinho e comer um pão de queijo?')">🔊 Escuchar diálogo</button>
+</p>
+</div>
+
+<h3>Guía fonológica interactiva (haz clic para escuchar cada sonido)</h3>
+<div class="cards">
+<article class="card">
+<h3>1. Diptongos nasales (-ão)</h3>
+<p>La terminación <b>“-ão”</b> se pronuncia nasalizando ambas vocales finales por la nariz (suena parecido a <i>corasáun</i>).</p>
+<p><b>Ejemplo:</b> <i>Coração</i> (corazón) / <i>Pão</i> (pan).</p>
+<button class="btn-voz" onclick="hablarPortugues('Coração, pão de queijo')">🔊 Escuchar -ão</button>
+</article>
+
+<article class="card">
+<h3>2. Palatalización de “di” y “ti”</h3>
+<p>En la mayoría de regiones (como Río y São Paulo), <b>“di”</b> suena como <i>dyi</i> y <b>“ti”</b> suena como <i>tchi</i>.</p>
+<p><b>Ejemplo:</b> <i>Bom dia</i> (buenos días) / <i>Tia</i> (tía).</p>
+<button class="btn-voz" onclick="hablarPortugues('Bom dia, tia! Tudo bem?')">🔊 Escuchar di / ti</button>
+</article>
+
+<article class="card">
+<h3>3. La “r” inicial y “rr”</h3>
+<p>Al inicio de palabra o doble (<b>rr</b>), se pronuncia aspirada como una “j” suave del español (<i>Jío de Yaneiro</i>).</p>
+<p><b>Ejemplo:</b> <i>Rio de Janeiro</i> / <i>Carro</i> (auto).</p>
+<button class="btn-voz" onclick="hablarPortugues('Rio de Janeiro, carro rápido')">🔊 Escuchar r / rr</button>
+</article>
+</div>
+
+</section>
+
+<section id="tradiciones">
+<h2>5. Tradiciones y festividades más relevantes</h2>
+<div class="cards">
+<article class="card">
+<h3>Carnaval de Brasil</h3>
+<p>Se celebra cada febrero o marzo antes de la Cuaresma. Combina los desfiles monumentales de las <i>escolas de samba</i> en los sambódromos de Río y São Paulo con los <i>blocos de rua</i> callejeros y el <i>frevo</i> y <i>axé</i> en Salvador de Bahía, Recife y Olinda.</p>
+</article>
+
+<article class="card">
+<h3>Festa Junina</h3>
+<p>Celebrada en junio en honor a San Antonio, San Juan y San Pedro, con especial fervor en el Nordeste (Campina Grande y Caruaru). Hay banderines de papel, fogatas, baile de <i>quadrilha</i> con vestimenta <i>caipira</i> y platillos de maíz.</p>
+</article>
+
+<article class="card">
+<h3>Réveillon y Festa de Iemanjá</h3>
+<p>La noche del 31 de diciembre millones visten de blanco en playas como Copacabana, saltan siete olas para pedir deseos y depositan flores en el mar en honor a <i>Iemanjá</i> (deidad del mar en las religiones afrobrasileñas Umbanda y Candomblé).</p>
+</article>
+
+<article class="card">
+<h3> Círio de Nazaré</h3>
+<p>Celebrado cada segundo domingo de octubre en Belém (Pará), reúne a más de dos millones de peregrinos en una de las procesiones católicas más multitudinarias del mundo, fusionando devoción mariana con gastronomía amazónica.</p>
+</article>
+</div>
+</section>
+
+<section id="artes">
+<h2>6. Música, danza, literatura y narrativa audiovisual</h2>
+<ul>
+<li><b>Capoeira:</b> Práctica cultural afrobrasileña creada durante la época esclavista como resistencia. Integra arte marcial, danza, acrobacias y música dentro de un círculo (<i>roda</i>) al ritmo del <b>berimbau</b> (instrumento de una cuerda de origen angoleño).</li>
+<li><b>Samba y Pagode:</b> Nacido en Río de Janeiro a partir de tradiciones afrobrasileñas, evolucionó desde las <i>rodas de samba</i> comunitarias hasta los sambódromos y el íntimo <i>pagode</i>.</li>
+<li><b>Bossa Nova, Tropicália y MPB:</b> Tras el refinamiento de la Bossa Nova (<i>Garota de Ipanema</i>), surgieron la contracultural <i>Tropicália</i> y la MPB (Caetano Veloso, Gilberto Gil, Chico Buarque y Elis Regina).</li>
+<li><b>Ritmos regionales y urbanos:</b> En el Nordeste destacan el <b>forró</b> (acordeón, triángulo y <i>zabumba</i>) y el <b>axé</b>; en todo el país dominan hoy el <b>sertanejo</b> y el <b>funk carioca</b>.</li>
+<li><b>Literatura y telenovelas:</b> Destacan <b>Machado de Assis</b> (<i>Dom Casmurro</i>), <b>Clarice Lispector</b> (<i>La hora de la estrella</i>), <b>Jorge Amado</b> (<i>Gabriela, clavo y canela</i>) y <b>Paulo Coelho</b> (<i>El alquimista</i>). Las telenovelas (como <i>Avenida Brasil</i> o <i>El clon</i>) son un fenómeno cultural exportado a más de 125 países.</li>
+</ul>
+</section>
+
+<section id="comida">
+<h2>7. Gastronomía típica brasileña</h2>
+
+<h3>Tres platillos emblemáticos</h3>
+<div class="cards">
+<article class="card">
+
+<img src="data:image/webp;base64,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"  width="250" height="150">
+
+<h3> 1. Feijoada</h3>
+<p><b>Ingredientes:</b> frijoles negros (<i>feijão preto</i>), cortes salados y ahumados de cerdo (<i>carne-seca</i>, costilla, lomo, <i>paio</i>, <i>linguiça</i>), ajo, cebolla y laurel.</p>
+<p><b>Preparación:</b> se desalan las carnes desde la víspera y se cuecen lentamente con los frijoles hasta lograr un caldo espeso. Se acompaña con arroz blanco, <i>farofa</i> (harina de yuca tostada), col rizada (<i>couve</i>) y rodajas de naranja.</p>
+<p><b>Significado y ocasión:</b> plato nacional que simboliza el mestizaje brasileño; se come tradicionalmente <b>miércoles y sábados al mediodía</b> con <i>caipirinha</i>.</p>
+</article>
+
+<article class="card">
+<img src="data:image/webp;base64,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"  width="250" height="150">
+
+<h3>2. Moqueca (Baiana)</h3>
+<p><b>Ingredientes:</b> postas de pescado blanco firme (robalo o mero) o camarones, cebolla, tomate, pimientos, cilantro, limón, leche de coco y aceite de palma (<i>azeite de dendê</i>).</p>
+<p><b>Preparación:</b> se dispone en capas dentro de una cazuela de barro (<i>panela de barro</i>) y se cocina a fuego lento en sus propios jugos, añadiendo leche de coco y <i>dendê</i> al final.</p>
+<p><b>Significado y ocasión:</b> fusión de técnicas indígenas y sabores africanos de Bahía; protagonista de <b>almuerzos dominicales junto al mar</b> y Semana Santa.</p>
+</article>
+
+<article class="card">
+<img src="data:image/webp;base64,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"  width="250" height="150">
+
+
+<h3> 3. Pão de Queijo</h3>
+<p><b>Ingredientes:</b> almidón de yuca dulce y agrio (<i>polvilho doce</i> y <i>azedo</i>), queso curado rallado (<i>Minas meia cura</i>), leche, aceite o mantequilla, huevos y sal.</p>
+<p><b>Preparación:</b> se escalda el <i>polvilho</i> con leche y aceite hirviendo, se integran los huevos y el queso, se forman pequeñas esferas y se hornean hasta quedar crujientes por fuera y elásticas por dentro.</p>
+<p><b>Significado y ocasión:</b> emblema de hospitalidad de Minas Gerais (sin gluten); se consume a diario en el <b>desayuno</b> o el <i><b>café da tarde</b></i>.</p>
+</article>
+</div>
+
+<h3>Antojos callejeros, postres y bebidas</h3>
+<div class="tabla-contenedor">
+<table>
+<thead>
+<tr>
+<th>Especialidad</th>
+<th>Región</th>
+<th>Descripción y ocasión de consumo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Acarajé</b></td>
+<td>Bahía (Nordeste)</td>
+<td>Bollo de frijol carita frito en aceite de palma (<i>dendê</i>), relleno de camarones secos, <i>vatapá</i> y salsa picante, vendido en la calle por las tradicionales <i>baianas</i>.</td>
+</tr>
+<tr>
+<td><b>Churrasco y Picanha</b></td>
+<td>Rio Grande do Sul (Sur)</td>
+<td>Cortes de res asados a las brasas con sal gruesa —destacando la <i>picanha</i>— acompañados de <i>farofa</i> y vinagreta en reuniones familiares.</td>
+</tr>
+<tr>
+<td><b>Coxinha</b></td>
+<td>São Paulo / Todo el país</td>
+<td>Bocadillo frito en forma de gota hecho con masa de caldo de pollo y relleno de pollo desmenuzado; el antojo callejero más popular.</td>
+</tr>
+<tr>
+<td><b>Brigadeiro</b></td>
+<td>Río de Janeiro / Todo el país</td>
+<td>Dulce de leche condensada, cacao y mantequilla cubierto de granillo de chocolate; indispensable en todas las fiestas de cumpleaños.</td>
+</tr>
+<tr>
+<td><b>Açaí na tigela</b></td>
+<td>Amazonía (Norte)</td>
+<td>Pulpa congelada del fruto de la palmera amazónica <i>açaí</i> servida en tazón con granola y plátano.</td>
+</tr>
+<tr>
+<td><b>Caipirinha y Guaraná</b></td>
+<td>Nacional / Amazonía</td>
+<td>La <i>Caipirinha</i> es el cóctel nacional protegido por decreto federal (con <i>cachaça</i>, lima, azúcar y hielo); también destaca el refresco de guaraná y el agua de coco.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="estilo">
+<h2>8. Características del estilo de vida</h2>
+<div class="cards">
+<article class="card">
+<h3> Religión y sincretismo</h3>
+<p>Según el Censo 2022 del IBGE, Brasil sigue siendo mayoritariamente cristiano (84 %–87 %), pero vive una pluralización: <b>católicos (56.7 %)</b>, <b>evangélicos y pentecostales (26.9 %)</b>, <b>sin religión (9.3 %)</b>, <b>espiritistas (1.8 %)</b> y religiones afrobrasileñas como <b>Umbanda y Candomblé (1.0 %)</b>, conviviendo en un marcado sincretismo cotidiano.</p>
+</article>
+
+<article class="card">
+<h3> Familia y sociabilidad</h3>
+<p>La familia extensa ocupa un lugar central con reuniones dominicales alrededor del <i>churrasco</i>. Destaca la cercanía afectiva: saludos con abrazos o besos en la mejilla y uso frecuente de diminutivos cariñosos (<i>amigão</i>, <i>cafezinho</i>, <i>tudo joia</i>).</p>
+</article>
+
+<article class="card">
+<h3> Trabajo y tiempo libre</h3>
+<p>La jornada laboral estándar es de 40 a 44 horas semanales. Mientras metrópolis como São Paulo tienen un ritmo financiero muy acelerado, existe una fuerte cultura de deporte al aire libre (fútbol, voleibol de playa, <i>futevôlei</i>, jiu-jitsu) y música en vivo en los <i>botecos</i>.</p>
+</article>
+
+<article class="card">
+<h3> Estereotipos frente a realidad</h3>
+<p>En el exterior suele reducirse Brasil a las playas de Río, la samba y el fútbol, pero es un país continental con enormes contrastes: desde la cultura fluvial indígena amazónica hasta los polos tecnológicos del Sudeste y las zonas vitivinícolas del Sur.</p>
+</article>
+</div>
+</section>
+
+<section id="mexico">
+<h2>9. Personas brasileñas en México y lazos culturales</h2>
+<p>
+De acuerdo con los datos oficiales del <b>Censo de Población y Vivienda 2020 del INEGI</b>, residen en México <b>8,689 personas nacidas en Brasil</b>, lo que convierte a los brasileños en la comunidad lusohablante más numerosa del país. Sin embargo, estimaciones consulares calculan que la presencia total supera las <b>15,000 a 18,000 personas</b> al incluir residentes temporales, estudiantes, deportistas, ejecutivos y personas con doble nacionalidad.
+</p>
+<p>
+Las mayores concentraciones se localizan en <b>Ciudad de México, Estado de México, Nuevo León (Monterrey), Jalisco (Guadalajara), Quintana Roo (Cancún y Riviera Maya), Veracruz y Querétaro</b>.
+</p>
+<ul>
+<li><b>Hermandad futbolística (México 1970):</b> Durante el Mundial de 1970, la selección brasileña liderada por Pelé jugó en el Estadio Jalisco de Guadalajara, donde la afición mexicana la adoptó como propia y celebró su tricampeonato.</li>
+<li><b>Intercambio audiovisual y musical:</b> Las telenovelas brasileñas han tenido gran audiencia en México, mientras que el bolero y la canción ranchera mexicana influyeron históricamente en el desarrollo del género <i>sertanejo</i> en Brasil.</li>
+
+
+</ul>
+</section>
+
+<section style="font-family: 'Segoe UI', Roboto, Arial, sans-serif; background-color: #0f172a; color: #f1f5f9; padding: 30px; border-radius: 10px; border-left: 5px solid #38bdf8; max-width: 750px; margin: 20px auto; line-height: 1.6;">
+  <h3 style="margin-top: 0; color: #ffffff; font-size: 1.3rem;">Recomendación: <em>Emergencia radiactiva</em> (Netflix)</h3>
+  <p style="margin-bottom: 0; color: #cbd5e1; font-size: 1rem;">
+    Si buscas una historia atrapante basada en hechos reales, <strong><em>Emergencia radiactiva</em></strong> (<em>Emergência Radioativa</em>) es una miniserie brasileña imperdible que retrata el accidente de cesio-137 ocurrido en Goiânia, Brasil, en 1987 —considerado el peor desastre radiológico fuera de una central nuclear—. Más allá del suspenso, la producción destaca porque está hecha 100 % con talento brasileño y muestra de forma muy humana cómo médicos, físicos y familias enfrentaron una crisis sanitaria sin precedentes que marcó la memoria colectiva del país y obligó a transformar sus leyes de seguridad nuclear.
+  </p>
+</section>
+
+<section id="juego">
+<h2>🎮 10. Juego: ¿Cuánto aprendiste?</h2>
+
+<p><b>1. ¿Cuál es la lengua oficial a nivel federal en Brasil?</b></p>
+<button onclick="respuesta(true, 'res1')">Portugués</button>
+<button onclick="respuesta(false, 'res1')">Español</button>
+<p id="res1"></p>
+
+<p><b>2. ¿Cuál es considerado el platillo nacional de Brasil?</b></p>
+<button onclick="respuesta(true, 'res2')">Feijoada</button>
+<button onclick="respuesta(false, 'res2')">Tacos</button>
+<p id="res2"></p>
+
+<p><b>3. ¿Qué instrumento de una sola cuerda acompaña la rueda de Capoeira?</b></p>
+<button onclick="respuesta(false, 'res3')">Mariachi</button>
+<button onclick="respuesta(true, 'res3')">Berimbau</button>
+<p id="res3"></p>
+
+<p><b>4. ¿Cuántas personas nacidas en Brasil registró el Censo 2020 del INEGI en México?</b></p>
+<button onclick="respuesta(true, 'res4')">8,689 personas</button>
+<button onclick="respuesta(false, 'res4')">500 personas</button>
+<p id="res4"></p>
+</section>
+
+</main>
+
+<footer>
+<p>Proyecto de Diversidad Lingüística e Interculturalidad</p>
+<p> INTEGRANTES</p>
+<p>Hernández D. Lorena </p>
+<p> Maldonado G. Crristina </p>
+<p> Pacheco P. Mayte Guadalupe </p>
+<p>Fuentes: IBGE (Censo 2022), INEGI (Censo 2020), UNESCO y material de investigación escolar.</p>
+<button onclick="window.scrollTo({top:0, behavior:'smooth'})">⬆ Volver arriba</button>
+</footer>
+
+<script>
+function respuesta(correcta, idElemento){
+  const resultado = document.getElementById(idElemento);
+  if(correcta){
+    resultado.textContent = "✅ ¡Respuesta correcta!";
+    resultado.style.color = "#16834a";
+    resultado.style.fontWeight = "bold";
+  } else {
+    resultado.textContent = "❌ Intenta nuevamente.";
+    resultado.style.color = "#b32828";
+    resultado.style.fontWeight = "bold";
+  }
+}
+
+/* Sintetizador de voz en portugués brasileño (pt-BR) para los ejemplos fonológicos */
+function hablarPortugues(texto){
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    const mensaje = new SpeechSynthesisUtterance(texto);
+    mensaje.lang = 'pt-BR';
+    mensaje.rate = 0.92;
+    window.speechSynthesis.speak(mensaje);
+  } else {
+    alert('Tu navegador no soporta la síntesis de voz automática.');
+  }
+}
+</script>
+
+</body>
+</html>
